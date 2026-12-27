@@ -11,4 +11,6 @@
 <a href="https://guerrillaradio.github.io/confudir_el_mapa_con_el_territorio/">铀</a><a href="https://guerrillaradio.github.io/watchtower/">235</a>
 <p>
 <P>
-<a href="https://guerrillaradio.github.io/resonancia_limbica/" style="color=#000000; text-decoration: none;">.</a>
+
+<a href="https://guerrillaradio.github.io/resonancia_limbica/"><div><font color="#000">.</font></div><div></div><div><font color="#000"> </font><font color="#000000"> </font></div></a>
+</p>
