@@ -12,5 +12,5 @@
 <p>
 <P>
 
-<a href="https://guerrillaradio.github.io/resonancia_limbica/"><div><font color="#000">..</font></div><div></div><div><font color="#000"> </font><font color="#000000"> </font></div></a>
+<a href="https://guerrillaradio.github.io/resonancia_limbica/"><div><font color="#000">.</font></div><div></div><div><font color="#000"> </font><font color="#000000"> </font></div></a>
 </p>
